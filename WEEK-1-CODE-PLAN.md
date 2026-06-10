@@ -1,4 +1,5 @@
 # Week 1 Code Plan: Marketplace Core Platform
+**Repo:** `Worldwidebro/marketplace-core`  
 **May 12-16, 2026 | Target: Staging Deployment Friday EOD**
 
 ---
